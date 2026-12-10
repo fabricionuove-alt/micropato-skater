@@ -45,4 +45,4 @@ acción = velstand(obs61) + 0.3 · clip(andar(obs67), -4, 4)
 
 ---
 
-\* ODD: gente que viene del 3D, el cine, el diseño, la publicidad, las ciencias de la conducta y la propaganda política. No somos ingenieros en robótica.
+\* ODD: gente que viene del 3D, el cine, el diseño, la publicidad, las ciencias de la conducta y la propaganda política.
