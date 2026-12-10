@@ -1,5 +1,12 @@
 # Pato skater: cerebros
 
+[![Video del pato en skate](video/pato-skate.jpg)](video/pato-skate.mp4)
+
+[Ver el video (mp4)](video/pato-skate.mp4)
+
+[10/12/26, 15:54]  Fabri: hay truco igual... la prueba no la tira tan bien.. ahi tiene una ayudin de animacion .. pero lo tira igual aunque no tan guau... y se sube, patea y dobla
+
+
 > **Experimental e inacabado.** Esto es un cuaderno de pruebas, no una librería terminada. Muchos cerebros son intentos intermedios, algunos andan mal, los nombres son los que les fuimos poniendo mientras entrenábamos y la documentación está incompleta. Se comparte tal cual, sin garantías.
 
 Cerebros (redes neuronales de control) para el **Microduck**, un pato robot chico, andando en skate en simulación MuJoCo. Se entrenaron con aprendizaje por refuerzo (PPO) en MuJoCo y en Isaac Lab, en Kaggle, Colab y una RTX 3070.
