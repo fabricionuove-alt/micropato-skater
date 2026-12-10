@@ -2,7 +2,7 @@
 
 ![Micropato Skater](video/portada.jpg)
 
-**Estos cerebros no los hizo un laboratorio: los hicimos personas como nosotros\*, con una placa de video casera y horas de prueba y error. Si ahora gente como nosotros puede hacer cerebros para robots, va a saltar la ficha.**
+**Si ahora personas como nosotros\* podemos hacer cerebros, va a saltar la ficha.**
 
 \* ODD: gente que viene del 3D, el cine, el diseño, la publicidad, las ciencias de la conducta y la propaganda política. No somos ingenieros en robótica.
 
