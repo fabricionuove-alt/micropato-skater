@@ -1,4 +1,4 @@
-# Pato skater: cerebros
+# Micropato Skater (skater micro-duck)
 
 ![Pato en skate, parte 1](video/parte1.gif)
 ![Pato en skate, parte 2](video/parte2.gif)
