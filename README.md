@@ -4,8 +4,6 @@
 
 **Si ahora personas como nosotros\* podemos hacer cerebros, va a saltar la ficha.**
 
-\* ODD: gente que viene del 3D, el cine, el diseño, la publicidad, las ciencias de la conducta y la propaganda política. No somos ingenieros en robótica.
-
 ![Pato en skate, parte 1](video/parte1.gif)
 ![Pato en skate, parte 2](video/parte2.gif)
 ![Pato en skate, parte 3](video/parte3.gif)
@@ -44,3 +42,7 @@ acción = velstand(obs61) + 0.3 · clip(andar(obs67), -4, 4)
 - El robot es el [Microduck de Pollen Robotics](https://github.com/pollen-robotics/microduck); el modelo, su cerebro base y sus licencias son de ellos.
 - El entrenamiento parte de [humanoid_skateboarding](https://github.com/TeleHuman/humanoid_skateboarding) (licencia CC BY-NC 4.0: **uso no comercial**), sobre [mjlab](https://github.com/mujocolab/mjlab) y [rsl_rl](https://github.com/leggedrobotics/rsl_rl).
 - Por eso estos cerebros se comparten también para **uso no comercial** (CC BY-NC 4.0), citando a los proyectos de arriba.
+
+---
+
+\* ODD: gente que viene del 3D, el cine, el diseño, la publicidad, las ciencias de la conducta y la propaganda política. No somos ingenieros en robótica.
