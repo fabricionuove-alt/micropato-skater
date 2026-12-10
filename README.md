@@ -2,7 +2,7 @@
 
 ![Micropato Skater](video/portada.jpg)
 
-**Estos cerebros no los hizo un laboratorio: los hicimos personas como nosotros, con una placa de video casera y horas de prueba y error. Si ahora gente como nosotros puede hacer cerebros para robots, a mucha gente le va a saltar la ficha.**
+**Estos cerebros no los hizo un laboratorio: los hicimos personas como nosotros, con una placa de video casera y horas de prueba y error. Si ahora gente como nosotros puede hacer cerebros para robots, va a saltar la ficha.**
 
 ![Pato en skate, parte 1](video/parte1.gif)
 ![Pato en skate, parte 2](video/parte2.gif)
