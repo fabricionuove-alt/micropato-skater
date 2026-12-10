@@ -1,8 +1,11 @@
 # Pato skater: cerebros
 
-[![Video del pato en skate](video/pato-skate.jpg)](video/pato-skate.mp4)
+![Pato en skate, parte 1](video/parte1.gif)
+![Pato en skate, parte 2](video/parte2.gif)
+![Pato en skate, parte 3](video/parte3.gif)
+![Pato en skate, parte 4](video/parte4.gif)
 
-[Ver el video (mp4)](video/pato-skate.mp4)
+[Ver el video completo con sonido (mp4)](video/pato-skate.mp4)
 
 [10/12/26, 15:54]  Fabri: hay truco igual... la prueba no la tira tan bien.. ahi tiene una ayudin de animacion .. pero lo tira igual aunque no tan guau... y se sube, patea y dobla
 
