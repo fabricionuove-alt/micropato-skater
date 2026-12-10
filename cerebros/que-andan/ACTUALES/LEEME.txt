@@ -1,0 +1,23 @@
+CEREBROS ACTUALES DEL PATO EN SKATE (09-11)
+
+1-andar-y-doblar-BASE.onnx
+   El de la web, el que MAS dobla: andar-d6t1 (curvas de 2 m de radio a los dos lados). NO se toca nunca.
+   Lleva adentro, como parte de la base: 1b-velstand-parte-de-la-base.onnx.
+   Movimiento = velstand + 0,3 x andar.
+
+2-agregado-olas-ULTIMO.pt
+   Va montado arriba de la base y suma correcciones chicas a cada motor, para que
+   la base ande en Isaac, en las olas y sin la mano. Es lo que se entrena ahora.
+   Copiado de: /d/isaaclab/pato/corridas/onda/model_2225.pt
+   Los que van mejorando se guardan solos en D:/isaaclab/pato/cerebros/onda-auto/.
+
+Todo lo demás de cerebros-que-andan/ y de D:/isaaclab/pato/cerebros/ son pruebas viejas.
+
+3-PATADA-descubierta-al-subirse.pt   (+ 3-PATADA-guia-ref_limpio.npz)
+   LA PATADA que salió por accidente el 08-11 a las 13:19, entrenando la subida con la guía «limpio».
+   Fabri: «eso es una patada»; pidió guardarla COMO PATADA y fundirla después con el de andar y doblar,
+   para que no termine desbalanceado.
+   Original: D:/isaaclab/pato/cerebros/pateo-limpio.pt (= corridas/pateo/model_3400.pt).
+   Para verla en Isaac:
+     REF=ref_limpio.npz CORRIDA=pateo K=0 MANO=1 CABEZA=0 APOYO_V=1 ... grabar.py
+   (MANO=0 es sin ayuda en el tronco.)

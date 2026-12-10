@@ -1,0 +1,30 @@
+# Pato skater: cerebros
+
+> **Experimental e inacabado.** Esto es un cuaderno de pruebas, no una librería terminada. Muchos cerebros son intentos intermedios, algunos andan mal, los nombres son los que les fuimos poniendo mientras entrenábamos y la documentación está incompleta. Se comparte tal cual, sin garantías.
+
+Cerebros (redes neuronales de control) para el **Microduck**, un pato robot chico, andando en skate en simulación MuJoCo. Se entrenaron con aprendizaje por refuerzo (PPO) en MuJoCo y en Isaac Lab, en Kaggle, Colab y una RTX 3070.
+
+## El cerebro principal
+
+`cerebros/principal/andar.onnx` es el que mejor anda y dobla en la tabla (internamente «andar-d6t1»; es el mismo archivo que `cerebros/skate/andar-d6t1.onnx`). Curvas de radio aproximado 1,9 a 2,6 m.
+
+No funciona solo: se suma a un cerebro base que mantiene al pato parado.
+
+```
+acción = velstand(obs61) + 0.3 · clip(andar(obs67), -4, 4)
+```
+
+- `cerebros/principal/velstand.onnx`: el cerebro base (pararse y caminar) del Microduck.
+- `cerebros/principal/andar.onnx`: la corrección para andar y doblar en skate.
+
+## El resto
+
+- `cerebros/skate/`: todos los otros cerebros de skate (`.onnx`) más las pistas y escenas MuJoCo (`.xml`, `.json`) que usa la página. Variantes de andar, bajadas, ollie, patada, subir a la tabla, `unico-*` (intentos de un solo cerebro que haga todo) y `maestro-*`.
+- `cerebros/que-andan/`: respaldos de cerebros que sí funcionan en Isaac Lab (`.pt` de PyTorch/rsl_rl): subir a la tabla de frente y de espaldas, quedarse parado arriba, patear, subir y andar. Su `LEEME.txt` explica cada uno.
+- `NOMBRES.md`: la lista de nombres con qué hace cada cerebro y si usa «mano» (una ayuda externa que lo sostiene durante el entrenamiento).
+
+## Créditos y licencias
+
+- El robot es el [Microduck de Pollen Robotics](https://github.com/pollen-robotics/microduck); el modelo, su cerebro base y sus licencias son de ellos.
+- El entrenamiento parte de [humanoid_skateboarding](https://github.com/TeleHuman/humanoid_skateboarding) (licencia CC BY-NC 4.0: **uso no comercial**), sobre [mjlab](https://github.com/mujocolab/mjlab) y [rsl_rl](https://github.com/leggedrobotics/rsl_rl).
+- Por eso estos cerebros se comparten también para **uso no comercial** (CC BY-NC 4.0), citando a los proyectos de arriba.

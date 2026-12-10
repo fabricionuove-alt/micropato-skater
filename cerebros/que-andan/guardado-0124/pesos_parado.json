@@ -1,0 +1,20 @@
+{
+ "PIVOTE": 4.0,
+ "TABLA_QUIETA": 2.0,
+ "EQUILIBRIO": 8.0,
+ "CAIDA": 60.0,
+ "VIVO": 5.0,
+ "IMITA": 2.0,
+ "SUAVE": 1.0,
+ "APOYO_TODO": 1.0,
+ "CORTE_FUERA": 1.0,
+ "PIES_FIJOS": 0.03,
+ "TABLA_PLANA": 4.0,
+ "EXITO_PARADO": 1.0,
+ "ESTABLE": 0.0,
+ "MARGEN": 4.0,
+ "POSE_MAX": 0.5,
+ "VIVO_CRECE": 0.5,
+ "UMBRAL": 0.8,
+ "SIN_TOPE": 1.0
+}
