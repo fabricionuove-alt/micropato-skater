@@ -4,7 +4,7 @@
 
 **Estos cerebros no los hizo un laboratorio: los hicimos personas como nosotros\*, con una placa de video casera y horas de prueba y error. Si ahora gente como nosotros puede hacer cerebros para robots, va a saltar la ficha.**
 
-\* ODD. Hacemos muchas cosas, pero a los fines del punto que queremos marcar: 3D, cine, diseño, publicidad, ciencias de la conducta, propaganda política, etc.
+\* ODD: gente que viene del 3D, el cine, el diseño, la publicidad, las ciencias de la conducta y la propaganda política. No somos ingenieros en robótica.
 
 ![Pato en skate, parte 1](video/parte1.gif)
 ![Pato en skate, parte 2](video/parte2.gif)
